@@ -1,3 +1,14 @@
+## 1.37.3 (2026-11-30)
+
+### Dependency updates
+
+- update dependency se.bjurr.violations:violations-lib to v3.0.4 (#43) ([c8286](https://github.com/tomasbjerre/violation-comments-to-gitlab-command-line/commit/c82864c792abfe6) renovate[bot])  
+- update dependency gradle to v9.9.3 (#42) ([0065f](https://github.com/tomasbjerre/violation-comments-to-gitlab-command-line/commit/0065f16079fee97) renovate[bot])  
+- update dependency gradle to v9.9.2 (#41) ([17e3d](https://github.com/tomasbjerre/violation-comments-to-gitlab-command-line/commit/17e3d7cd8aeb6cb) renovate[bot])  
+- update dependency gradle to v9.9.1 (#40) ([4a0a8](https://github.com/tomasbjerre/violation-comments-to-gitlab-command-line/commit/4a0a86f375e25d1) renovate[bot])  
+- update dependency se.bjurr.violations:violation-comments-to-gitlab-lib to v2.0.3 (#39) ([226c3](https://github.com/tomasbjerre/violation-comments-to-gitlab-command-line/commit/226c36b48180d24) renovate[bot])  
+- update dependency gradle to v9.9.0 (#38) ([6b60c](https://github.com/tomasbjerre/violation-comments-to-gitlab-command-line/commit/6b60ccdbc0af10f) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-command-shadow to v2.4.5 (#37) ([48abe](https://github.com/tomasbjerre/violation-comments-to-gitlab-command-line/commit/48abeebe4cad63e) renovate[bot])  
 ## 1.37.2 (2026-10-28)
 
 ### Dependency updates
